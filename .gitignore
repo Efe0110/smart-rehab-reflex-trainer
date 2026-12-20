@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
+# PDFs generated at runtime
+tpj_result_*.pdf
+dashboard/TPJ_Result.pdf
+TPJ_Result.pdf

@@ -1,0 +1,9 @@
+# Raspberry Pi 4B side (Raspberry Pi OS, Python 3)
+RPi.GPIO
+adafruit-blinka
+adafruit-circuitpython-neotrellis
+adafruit-circuitpython-ssd1306
+raspberrypi-tm1637
+smbus2
+Pillow
+fpdf2
